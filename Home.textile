@@ -1,1 +1,3 @@
 Welcome to the iOS-Swift-LogSample wiki!
+
+"Page1":https://github.com/makopy1980/iOS-Swift-LogSample/wiki/Page1
